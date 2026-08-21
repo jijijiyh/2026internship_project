@@ -39,6 +39,10 @@ jobs:
         run: npm install -g jupyter-book
       - name: Build HTML Assets
         run: jupyter-book build --html
+      - name: Copy static files
+        run: |
+          mkdir -p _build/html/_static/
+          cp -r _static/* _build/html/_static/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
