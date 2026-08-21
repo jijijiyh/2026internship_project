@@ -16,6 +16,7 @@ project:
     - file: analyses.md
 site:
   template: book-theme
+  base url: /2026internship_project
   static: 
   - _static
   # options: 
