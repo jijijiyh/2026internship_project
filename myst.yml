@@ -16,6 +16,8 @@ project:
     - file: analyses.md
 site:
   template: book-theme
-  # options:
+  static: 
+  - _static
+  # options: 
   #   favicon: favicon.ico
   #   logo: site_logo.png
