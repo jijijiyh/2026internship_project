@@ -24,4 +24,13 @@ The second day was entirely devoted to understanding Nanshan's historical signif
 
 ![tudigong](_static/IMG_5613.jpg)
 
+Tudi Gong greets the group with a safe passage!
+
+**Nanshan environment**
+<iframe  src="https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://i.ibb.co/Cp3shdHd/environment.jpg&autoLoad=true" 
+  width="100%" 
+  height="450px" 
+  style="border:none;">
+</iframe>
+
 **Note**: To track the paths for both day one and two, **CoMaps** was utilized. As for mapping the graves, **QField**'s usability was tested out. 

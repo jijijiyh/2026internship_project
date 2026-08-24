@@ -9,8 +9,8 @@ Before diving into the primary topic of the project, I want to first provide a h
 
 Dr. James Maxwell was the first Presbyterian missionary to reside in Tainan, establishing the church, a medical clinic on the west gate, and the first Western hospital in the island: Sin-Lau Hospital. While fellow Scottsman, Thomas Barclay was heavily involved in education and civic movements, founding the first Western college. Interestingly, Barclay was one of the missionaries whom spent the remainder of his life in Taiwan -- as his gravestone attests,  "[Barclay] served sixty years in Formosa."
 
-![qgis map](_static/sanfenzi%20to%20tainan.jpg)
-*source: 臺南百年歷史地圖* 
+![qgis map](_static/sanfenzi.jpg)
+
 
 It is important to note that while his grave is famously situated in Nanshan, he was not initially buried there. Much like other missionaries, his grave was relocated from Sanfenzi （三分仔墓地）, a burial ground and wasteland in Tainan's northern gates, likewise thought to be the earliest church cemetery (Wu, 2024).  
 

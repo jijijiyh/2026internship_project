@@ -52,7 +52,8 @@ The use of the calendars make the changing of times more abundantly clear. In ad
 </div>
 
 3. Grave with a story
-![alt text](<_static/Untitled design.png>)
+
+![phil](_static/phil.png)
 
 4. The ages of the deceased in the children's graveyard fall within the age range of zero (0) to seventy-three (73) years old.
 5. Compared to traditional Han-Chinese burials, the graves here were much simpler in design, likewise with less identifying inscriptions (such as familial relations, etc.)
