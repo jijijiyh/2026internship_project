@@ -22,5 +22,6 @@ There were a total of 36 graves. Conveniently, the children's graveyard was loca
 
 The second day was entirely devoted to understanding Nanshan's historical significance and the ongoing campaign to preserve Nanshan lead by the 守護南山公墓青年陣線 (Nanshan Cemetery Youth Front).
 
+![tudigong](_static/IMG_5613.jpg)
 
 **Note**: To track the paths for both day one and two, **CoMaps** was utilized. As for mapping the graves, **QField**'s usability was tested out. 
