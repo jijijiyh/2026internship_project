@@ -5,12 +5,13 @@
 2. Analyze grave inscriptions and its languages.
 
 ## Introdiction
-As Foucoult (1986) described, cemeteries are heterotopias and cultural sites that mirror social realities and historical changes. Likewise, they also serve as memory spaces. Inside Taiwan's oldest and largest cemetery, Nanshan, memories of Tainan's Presbyterian Church are preserved. The Christian Cemetery act as the final resting place of church members, both local and foreign, young and old.
+Cemeteries are heterotopias, containing diverse worlds and cultures. They are cultural sites that mirror social realities and reflect historical changes. The Nanshan Cemetery in Tainan, for instance, although it is widely populated by Ming and Qing-era Han-Chinese tombs and its deceased, is also the resting place of several foreign individuals, namely the  missionaries. Thomas Barclay, Elizabeth Ferguson, Margaret Barnett and other missionaries' service in Taiwan are honored in Nanshan's Christian Cemetery. Likewise, deceased infant and children belonging to the Presbyterian Church are buried in the area. In a way, the cemetery acts as a memory space, preserving individual and national histories. 
 
-This project is a documentation of the Nanshan Christian Cemetery, in particular the the children's graves. In addition, gravestone inscriptions were also analyzed to gain a deeper understanding of past societies.
+Applying Foucoult (1986)'s concept of heterotopia, this project is a documentation of the Nanshan Christian Cemetery, of special interest are the children's graves contained area. The project is a practical application of the tools and lessons learned from the internship's GIS and data management classes. In addition, OCR programs were also experimented with to extract text from gravestone inscriptions. 
+
 ### Research Questions
 * How is the Nanshan Christian Cemetery a heteropia?
-* How do gravestones reflect community and individual identity?
+* How do gravestones reflect community and individual identities?
 * What is the current state of the graves?
 
 ## Tools

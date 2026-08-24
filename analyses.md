@@ -44,7 +44,7 @@ The use of the calendars make the changing of times more abundantly clear. In ad
 4. Compared to traditional Han-Chinese burials, the graves here were much simpler in design, likewise with less identifying inscriptions (such as familial relations, etc.)
 
 ## Conclusion 
-The cemetery as the "other" space 
+The cemetery is both a memory space and a 
 
 
 ## Areas for further research

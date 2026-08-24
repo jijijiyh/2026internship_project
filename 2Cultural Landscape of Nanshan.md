@@ -1,6 +1,6 @@
 # The Cultural Landscape of Nanshan Cemetery, Tainan (南山公墓）
 
-<div style="position: relative; width: 100%; aspect-ratio: 1 / 1; max-width: 700px; margin: 0 auto;">
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; max-width: 700px; margin: 0 auto;">
   <iframe 
     frameborder="0" 
     class="juxtapose" 
@@ -8,6 +8,7 @@
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;">
   </iframe>
 </div>
+
 Nanshan Cemetery is known by several names: Nanjiao Cemetery (南校墓地), Kuidou Mountain (魁斗山) and Guizi Mountain (貴子山) in the Ming and Qing dynasties; Tongpanqian (桶盤淺) in Japanese colonial times; the Nanshan First Cemetery (臺南市第一公墓) in postwar; and Nanshan Cemetery, today. Its many titles attest to its long history that spans 400 years, as old as Taiwan's. 
 
 <iframe  src="https://cdn.pannellum.org/2.5/pannellum.htm#panorama=https://i.ibb.co/WWg53k1K/remaining-burial-mounds.jpg&autoLoad=true" 
